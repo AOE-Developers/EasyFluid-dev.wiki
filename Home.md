@@ -1,6 +1,5 @@
 ---
-layout: slide
-title: Welcome to our wiki
+
 
 #Welcome to our wiki!
 ---
